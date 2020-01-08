@@ -23,6 +23,7 @@ Using this component is quite simple. There is a log displayed on the basic inte
 **2. Extension Guide**
 
 If you want to implement your own code generator, then you need to connect your plug-in to an extension point which requires a name and also to implement an interface. The interface is open and allows for the using class to receive the desired name for the superclass as well as two lists, one for methods and one for attributes. 
+There is [another repository](https://github.com/marcomr22/pa-iscde-mmrss11-ext) that contains an example of this.
 
 **3. Technical Documentation**
 
